@@ -1,0 +1,107 @@
+{
+  "scanned": 9,
+  "eligible": 7,
+  "recommended": [
+    {
+      "number": 22,
+      "title": "Export drops timezone for recurring events",
+      "score": 16,
+      "evidence": [
+        "Priority labels +6",
+        "Concrete reproduction / expected behavior +4",
+        "Help-wanted or newcomer label +3",
+        "Stale 32 days +3"
+      ],
+      "group": "Fix first",
+      "action": "Reproduce locally; add a regression test before modifying code.",
+      "duplicate_of": null
+    },
+    {
+      "number": 41,
+      "title": "Crash when importing a CSV with a blank header",
+      "score": 15,
+      "evidence": [
+        "Priority labels +9",
+        "Concrete reproduction / expected behavior +4",
+        "Capped discussion activity +2"
+      ],
+      "group": "Fix first",
+      "action": "Reproduce locally; add a regression test before modifying code.",
+      "duplicate_of": null
+    },
+    {
+      "number": 39,
+      "title": "Document keyboard shortcuts on the setup page",
+      "score": 8,
+      "evidence": [
+        "Priority labels +1",
+        "Concrete reproduction / expected behavior +4",
+        "Help-wanted or newcomer label +3"
+      ],
+      "group": "Quick wins",
+      "action": "Check the documented workflow; then prepare a small, reviewable change.",
+      "duplicate_of": null
+    }
+  ],
+  "backlog": [
+    {
+      "number": 51,
+      "title": "<script>alert(1)</script> example label",
+      "score": 5,
+      "evidence": [
+        "Priority labels +1",
+        "Concrete reproduction / expected behavior +4"
+      ],
+      "group": "Quick wins",
+      "action": "Check the documented workflow; then prepare a small, reviewable change.",
+      "duplicate_of": null
+    },
+    {
+      "number": 45,
+      "title": "Refactor settings form",
+      "score": 3,
+      "evidence": [
+        "Priority labels +1",
+        "Stale 15 days +2"
+      ],
+      "group": "Clarify",
+      "action": "Confirm expected outcome and acceptance criteria before implementing.",
+      "duplicate_of": null
+    },
+    {
+      "number": 50,
+      "title": "Feature: optional pastel themes",
+      "score": 3,
+      "evidence": [
+        "Priority labels +1",
+        "Capped discussion activity +2"
+      ],
+      "group": "Clarify",
+      "action": "Confirm expected outcome and acceptance criteria before implementing.",
+      "duplicate_of": null
+    }
+  ],
+  "duplicates": [
+    {
+      "number": 37,
+      "title": "Crash importing CSV with blank header",
+      "score": 7,
+      "evidence": [
+        "Priority labels +6",
+        "Capped discussion activity +1"
+      ],
+      "group": "Fix first",
+      "action": "Reproduce locally; add a regression test before modifying code.",
+      "duplicate_of": 41
+    }
+  ],
+  "guardrails": [
+    "Read-only GET requests, public repositories only",
+    "No external model call",
+    "No issue creation, comments, closure, or repo mutation",
+    "All ranking criteria visible; duplicate suggestions require review"
+  ],
+  "mode": "fixture",
+  "repo": "synthetic/lanterndesk",
+  "generated_at": "2026-12-27T12:00:00+00:00"
+}
